@@ -6,7 +6,7 @@
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="description" content="Informasi legalitas PT LYVA INDONESIA GROUP, perusahaan induk digital Indonesia yang resmi berdiri pada 28 April 2026 dengan nomor AHU-A0849697.AH.01.30.TAHUN 2026.">
     <meta name="keywords" content="legalitas LYVA, PT LYVA INDONESIA GROUP, AHU LYVA Indonesia, LYVA Indonesia legal">
-    <link rel="canonical" href="https://lyvaindonesia.com/legalitas">
+    <link rel="canonical" href="https://ptlyvaindonesia.my.id/legalitas">
     <title>Legalitas PT LYVA INDONESIA GROUP</title>
     <link rel="icon" type="image/png" href="{{ asset('images/lyva-logo-no-bg.png') }}">
     <link rel="apple-touch-icon" href="{{ asset('images/lyva-logo-no-bg.png') }}">
@@ -20,12 +20,12 @@
             "@graph": [
                 {
                     "@type": "Organization",
-                    "@id": "https://lyvaindonesia.com/#organization",
+                    "@id": "https://ptlyvaindonesia.my.id/#organization",
                     "name": "PT LYVA INDONESIA GROUP",
                     "legalName": "PT LYVA INDONESIA GROUP",
                     "identifier": "AHU-A0849697.AH.01.30.TAHUN 2026",
                     "foundingDate": "2026-04-28",
-                    "url": "https://lyvaindonesia.com/",
+                    "url": "https://ptlyvaindonesia.my.id/",
                     "email": "info@lyvaindonesia.com",
                     "areaServed": "Indonesia",
                     "contactPoint": {
@@ -38,16 +38,16 @@
                 },
                 {
                     "@type": "WebPage",
-                    "@id": "https://lyvaindonesia.com/legalitas#webpage",
-                    "url": "https://lyvaindonesia.com/legalitas",
+                    "@id": "https://ptlyvaindonesia.my.id/legalitas#webpage",
+                    "url": "https://ptlyvaindonesia.my.id/legalitas",
                     "name": "Legalitas PT LYVA INDONESIA GROUP",
-                    "about": { "@id": "https://lyvaindonesia.com/#organization" }
+                    "about": { "@id": "https://ptlyvaindonesia.my.id/#organization" }
                 },
                 {
                     "@type": "BreadcrumbList",
                     "itemListElement": [
-                        { "@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://lyvaindonesia.com/" },
-                        { "@type": "ListItem", "position": 2, "name": "Legalitas", "item": "https://lyvaindonesia.com/legalitas" }
+                        { "@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://ptlyvaindonesia.my.id/" },
+                        { "@type": "ListItem", "position": 2, "name": "Legalitas", "item": "https://ptlyvaindonesia.my.id/legalitas" }
                     ]
                 }
             ]

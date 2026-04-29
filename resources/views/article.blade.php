@@ -19,10 +19,10 @@
             '@graph' => [
                 [
                     '@type' => 'Organization',
-                    '@id' => 'https://lyvaindonesia.com/#organization',
+                    '@id' => 'https://ptlyvaindonesia.my.id/#organization',
                     'name' => 'PT LYVA INDONESIA GROUP',
                     'legalName' => 'PT LYVA INDONESIA GROUP',
-                    'url' => 'https://lyvaindonesia.com/',
+                    'url' => 'https://ptlyvaindonesia.my.id/',
                     'identifier' => 'AHU-A0849697.AH.01.30.TAHUN 2026',
                     'foundingDate' => '2026-04-28',
                     'email' => 'info@lyvaindonesia.com',
@@ -40,8 +40,8 @@
                     'url' => $articleUrl,
                     'name' => $article['title'],
                     'description' => $article['description'],
-                    'isPartOf' => ['@id' => 'https://lyvaindonesia.com/#website'],
-                    'about' => ['@id' => 'https://lyvaindonesia.com/#organization'],
+                    'isPartOf' => ['@id' => 'https://ptlyvaindonesia.my.id/#website'],
+                    'about' => ['@id' => 'https://ptlyvaindonesia.my.id/#organization'],
                 ],
                 [
                     '@type' => 'Article',
@@ -52,8 +52,8 @@
                     'datePublished' => '2026-04-29',
                     'dateModified' => '2026-04-29',
                     'inLanguage' => 'id-ID',
-                    'author' => ['@id' => 'https://lyvaindonesia.com/#organization'],
-                    'publisher' => ['@id' => 'https://lyvaindonesia.com/#organization'],
+                    'author' => ['@id' => 'https://ptlyvaindonesia.my.id/#organization'],
+                    'publisher' => ['@id' => 'https://ptlyvaindonesia.my.id/#organization'],
                     'mainEntityOfPage' => ['@id' => $articleUrl . '#webpage'],
                 ],
                 [

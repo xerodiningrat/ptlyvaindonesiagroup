@@ -9,12 +9,12 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="PT LYVA INDONESIA GROUP">
     <meta property="og:description" content="Perusahaan induk digital yang menaungi layanan transaksi, komunitas reseller, dan perdagangan produk digital melalui brand LYVA Indonesia.">
-    <meta property="og:url" content="https://lyvaindonesia.com/">
+    <meta property="og:url" content="https://ptlyvaindonesia.my.id/">
     <meta property="og:site_name" content="PT LYVA INDONESIA GROUP">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="PT LYVA INDONESIA GROUP">
     <meta name="twitter:description" content="Holding digital Indonesia untuk transaksi produk digital, reseller, merchant, komunitas, dan distribusi layanan LYVA.">
-    <link rel="canonical" href="https://lyvaindonesia.com/">
+    <link rel="canonical" href="https://ptlyvaindonesia.my.id/">
     <title>PT LYVA INDONESIA GROUP</title>
     <link rel="icon" type="image/png" href="{{ asset('images/lyva-logo-no-bg.png') }}">
     <link rel="apple-touch-icon" href="{{ asset('images/lyva-logo-no-bg.png') }}">
@@ -28,10 +28,10 @@
             "@graph": [
                 {
                     "@type": "Organization",
-                    "@id": "https://lyvaindonesia.com/#organization",
+                    "@id": "https://ptlyvaindonesia.my.id/#organization",
                     "name": "PT LYVA INDONESIA GROUP",
                     "alternateName": ["LYVA Indonesia", "LYVA GROUP"],
-                    "url": "https://lyvaindonesia.com/",
+                    "url": "https://ptlyvaindonesia.my.id/",
                     "foundingDate": "2026-04-28",
                     "legalName": "PT LYVA INDONESIA GROUP",
                     "identifier": "AHU-A0849697.AH.01.30.TAHUN 2026",
@@ -62,22 +62,22 @@
                 },
                 {
                     "@type": "AboutPage",
-                    "@id": "https://lyvaindonesia.com/#about",
-                    "url": "https://lyvaindonesia.com/",
+                    "@id": "https://ptlyvaindonesia.my.id/#about",
+                    "url": "https://ptlyvaindonesia.my.id/",
                     "name": "Tentang PT LYVA INDONESIA GROUP",
-                    "isPartOf": { "@id": "https://lyvaindonesia.com/#website" },
-                    "about": { "@id": "https://lyvaindonesia.com/#organization" }
+                    "isPartOf": { "@id": "https://ptlyvaindonesia.my.id/#website" },
+                    "about": { "@id": "https://ptlyvaindonesia.my.id/#organization" }
                 },
                 {
                     "@type": "WebSite",
-                    "@id": "https://lyvaindonesia.com/#website",
-                    "url": "https://lyvaindonesia.com/",
+                    "@id": "https://ptlyvaindonesia.my.id/#website",
+                    "url": "https://ptlyvaindonesia.my.id/",
                     "name": "PT LYVA INDONESIA GROUP",
-                    "publisher": { "@id": "https://lyvaindonesia.com/#organization" }
+                    "publisher": { "@id": "https://ptlyvaindonesia.my.id/#organization" }
                 },
                 {
                     "@type": "FAQPage",
-                    "@id": "https://lyvaindonesia.com/#faq",
+                    "@id": "https://ptlyvaindonesia.my.id/#faq",
                     "mainEntity": [
                         {
                             "@type": "Question",

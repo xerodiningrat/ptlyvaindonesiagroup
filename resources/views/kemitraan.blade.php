@@ -6,7 +6,7 @@
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="description" content="Program kemitraan PT LYVA INDONESIA GROUP untuk reseller produk digital, merchant API, komunitas, kreator, dan penyedia layanan digital di Indonesia.">
     <meta name="keywords" content="kemitraan LYVA, reseller LYVA, merchant API LYVA, partner produk digital, LYVA Indonesia">
-    <link rel="canonical" href="https://lyvaindonesia.com/kemitraan">
+    <link rel="canonical" href="https://ptlyvaindonesia.my.id/kemitraan">
     <title>Kemitraan LYVA Indonesia - PT LYVA INDONESIA GROUP</title>
     <link rel="icon" type="image/png" href="{{ asset('images/lyva-logo-no-bg.png') }}">
     <link rel="apple-touch-icon" href="{{ asset('images/lyva-logo-no-bg.png') }}">
@@ -20,9 +20,9 @@
             "@graph": [
                 {
                     "@type": "Organization",
-                    "@id": "https://lyvaindonesia.com/#organization",
+                    "@id": "https://ptlyvaindonesia.my.id/#organization",
                     "name": "PT LYVA INDONESIA GROUP",
-                    "url": "https://lyvaindonesia.com/",
+                    "url": "https://ptlyvaindonesia.my.id/",
                     "email": "info@lyvaindonesia.com",
                     "identifier": "AHU-A0849697.AH.01.30.TAHUN 2026",
                     "foundingDate": "2026-04-28",
@@ -30,16 +30,16 @@
                 },
                 {
                     "@type": "WebPage",
-                    "@id": "https://lyvaindonesia.com/kemitraan#webpage",
-                    "url": "https://lyvaindonesia.com/kemitraan",
+                    "@id": "https://ptlyvaindonesia.my.id/kemitraan#webpage",
+                    "url": "https://ptlyvaindonesia.my.id/kemitraan",
                     "name": "Kemitraan LYVA Indonesia",
-                    "about": { "@id": "https://lyvaindonesia.com/#organization" }
+                    "about": { "@id": "https://ptlyvaindonesia.my.id/#organization" }
                 },
                 {
                     "@type": "BreadcrumbList",
                     "itemListElement": [
-                        { "@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://lyvaindonesia.com/" },
-                        { "@type": "ListItem", "position": 2, "name": "Kemitraan", "item": "https://lyvaindonesia.com/kemitraan" }
+                        { "@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://ptlyvaindonesia.my.id/" },
+                        { "@type": "ListItem", "position": 2, "name": "Kemitraan", "item": "https://ptlyvaindonesia.my.id/kemitraan" }
                     ]
                 }
             ]
